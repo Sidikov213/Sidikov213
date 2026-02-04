@@ -1,114 +1,109 @@
-# 🍊 Paulonia | Premium Food Delivery
+# 👋 Sidikov Sodirkhon | Fullstack Developer
 
 <div align="center">
 
-![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=for-the-badge&logo=typescript)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=for-the-badge&logo=tailwind-css)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-Animation-purple?style=for-the-badge&logo=framer)
+![Frontend](https://img.shields.io/badge/Frontend-React%20%7C%20Next.js-blueviolet?style=for-the-badge)
+![Backend](https://img.shields.io/badge/Backend-Python%20%7C%20FastAPI-0ea5e9?style=for-the-badge)
+![UI](https://img.shields.io/badge/UI-Tailwind%20CSS%20%7C%20Framer%20Motion-orange?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Open%20to%20Work-success?style=for-the-badge)
 
-**Современный, быстрый и невероятно красивый сервис доставки еды.**
-*Махачкала & Каспийск*
+<br />
 
-[Посмотреть демо](http://localhost:3000) (локально) · [Сообщить о баге](https://github.com/yourusername/pavlonia/issues)
+**Fullstack-разработчик с фокусом на дизайн, UX и современные веб-технологии**  
+_Красивые интерфейсы · Быстрые приложения · Чистый код_
+
+<br />
+
+🌍 Россия / Германия  
+🎓 IT & Programming  
+🚀 Open to opportunities
 
 </div>
 
 ---
 
-## ✨ О Проекте
+## ✨ Обо мне
 
-**Paulonia** — это переосмысление того, как должен выглядеть современный food-tech. Мы ушли от скучных каталогов к **эмоциональному дизайну**, который вызывает аппетит с первого взгляда.
+Я — **начинающий Fullstack-разработчик**, который делает упор не только на код,  
+но и на **визуал, удобство и эмоции пользователя**.
 
-Проект создан с использованием передового стека технологий, обеспечивающего молниеносную производительность, SEO-оптимизацию и плавные анимации уровня 60 FPS.
+Мне важно, чтобы продукт:
+- выглядел **дорого**
+- работал **быстро**
+- был **понятен без инструкций**
 
-### 🎨 Дизайн-философия
-*   **Dark Mode Premium**: Глубокие темные оттенки (`Slate-900`) в сочетании с сочным оранжевым акцентом (`Orange-500`).
-*   **Glassmorphism**: Эффект матового стекла для создания глубины и легкости интерфейса.
-*   **Micro-interactions**: Отзывчивые кнопки, 3D-эффекты при наведении и плавные переходы.
-
----
-
-## 🚀 Ключевые Возможности
-
-- **🛍️ Умная Корзина**: Состояние сохраняется без перезагрузки страницы (React Context API).
-- **📱 Mobile-First**: Идеальная адаптация под любые устройства.
-- **⚡ Производительность**: Next.js App Router + Server Components для мгновенной загрузки.
-- **🔍 Навигация**: Sticky-header и "умное" меню категорий, которое следует за скроллом.
-- **💎 UI Компоненты**: Кастомная библиотека компонентов (Buttons, Cards, Inputs) на базе Tailwind.
-- **🎭 Анимации**: Сложные сценарные анимации с использованием `Framer Motion`.
+Интересуюсь **web-разработкой, UI/UX, анимациями, автоматизацией и AI-инструментами**.
 
 ---
 
-## 🛠️ Технологический Стек
+## 🚀 Мой стек
 
-| Категория | Технологии |
-|-----------|------------|
-| **Core** | [Next.js 16 (App Router)](https://nextjs.org/), [React 19](https://react.dev/) |
-| **Язык** | [TypeScript](https://www.typescriptlang.org/) (Strict Mode) |
-| **Стилизация** | [Tailwind CSS v3](https://tailwindcss.com/), [CLSX](https://github.com/lukeed/clsx) |
-| **Анимации** | [Framer Motion](https://www.framer.com/motion/) |
-| **Иконки** | [Lucide React](https://lucide.dev/) |
-| **Линтинг** | ESLint, Prettier |
+### 🖥 Frontend
+- HTML5 / CSS3 / JavaScript (ES6+)
+- React
+- Next.js (App Router)
+- Tailwind CSS
+- Framer Motion
 
----
+### ⚙️ Backend
+- Python
+- FastAPI
+- SQLite / PostgreSQL (база)
+- REST API
 
-## 🏁 Запуск Проекта
-
-### Предварительные требования
-*   Node.js 18+
-*   npm или yarn
-
-### Установка
-
-1. **Клонируйте репозиторий:**
-   ```bash
-   git clone https://github.com/yourusername/pavlonia.git
-   cd pavlonia
-   ```
-
-2. **Установите зависимости:**
-   ```bash
-   npm install
-   ```
-
-3. **Запустите сервер разработки:**
-   ```bash
-   npm run dev
-   ```
-
-4. **Откройте в браузере:**
-   Перейдите по адресу [http://localhost:3000](http://localhost:3000).
+### 🧰 Инструменты
+- Git / GitHub
+- Figma
+- Cursor AI
+- ESLint / Prettier
 
 ---
 
-## 📂 Структура Проекта
+## 💼 Проекты
 
-```
-pavlonia/
-├── app/                  # Next.js App Router (страницы, лейауты)
-│   ├── globals.css       # Глобальные стили и Tailwind директивы
-│   ├── layout.tsx        # Корневой макет
-│   └── page.tsx          # Главная страница
-├── components/           # React компоненты
-│   ├── features/         # Крупные функциональные блоки (Hero, Menu, Cart)
-│   ├── layout/           # Каркас страницы (Header, Footer)
-│   └── ui/               # Базовые UI элементы (Button, Input)
-├── context/              # React Context (Global State Management)
-├── lib/                  # Утилиты и моковые данные
-└── public/               # Статические файлы (картинки, иконки)
-```
+### 🍊 **Paulonia — Premium Food Delivery**
+Современный food-tech сервис с акцентом на дизайн и UX  
+**Stack:** Next.js · TypeScript · Tailwind · Framer Motion  
+
+> Dark-mode, glassmorphism, micro-animations, mobile-first
 
 ---
 
-## 🤝 Контакты
+### 💈 **Barbershop Website**
+Сайт барбершопа с онлайн-записью клиентов  
+**Stack:** React · Tailwind · Backend API  
 
-Разработано с ❤️ и вниманием к деталям.
+> Упор на удобство клиентов и автоматизацию записи
 
-**Sodirhon** — *Fullstack Developer*
+---
+
+### 🎓 **Дипломный проект**
+Веб-приложение для колледжа (расписание / объявления / авторизация)  
+**Stack:** React · FastAPI · SQLite  
+
+---
+
+## 📊 GitHub статистика
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+
+</div>
+
+---
+
+## 📫 Связь
+
+- 💬 Telegram: @yourusername  
+- ✉️ Email: your@email.com  
+- 🌐 Portfolio: https://sidikovsd.ru  
 
 ---
 
 <div align="center">
-  <sub>Built with Next.js & Tailwind CSS. © 2026 Paulonia Project.</sub>
+
+✨ **Always learning. Always building.** ✨
+
 </div>
