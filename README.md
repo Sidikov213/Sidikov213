@@ -1,79 +1,77 @@
-# Привет, я Содирхон 👋
+# Содирхон Сидиков
+### Python Developer (AI + Integrations)
 
-**Junior Fullstack Developer**  
-Python / FastAPI / Django / Flask · Node.js · React / Next.js · PostgreSQL · Docker · Linux deploy
+**от 100 000 ₽ · Удалённая работа · Махачкала**
 
-Я начинающий fullstack-разработчик. Основной опыт — учебные и pet-проекты, где я сам проектировал backend, писал API, подключал базу данных, делал frontend и разворачивал проекты на сервере.
-
-Сейчас ищу работу или стажировку на позицию **Junior Backend / Junior Fullstack Developer**.
+📬 Telegram: [@sidikovsd](https://t.me/sidikovsd) · Email: sodirhonsidikov512@gmail.com
+🌐 [github.com/Sidikov213](https://github.com/Sidikov213) · [sidikovsd.ru](https://sidikovsd.ru)
 
 ---
 
-## Что умею
+## О себе
 
-### Backend
-- Python: FastAPI, Django, Flask
-- REST API, авторизация, JWT, роли пользователей
-- SQLAlchemy, Alembic, работа с миграциями
-- PostgreSQL, SQLite
-- Интеграции со сторонними API и webhook
+Python-разработчик с практическим опытом создания коммерческих систем в production. Разработал систему лояльности, через которую прошло более 57 млн ₽ оборота и зарегистрировано 190 клиентов. Финалист федерального Альфа Хакатона (топ-10, Москва), опыт руководства командой. Специализируюсь на backend-разработке, AI-интеграциях и автоматизации бизнес-процессов.
 
-### Frontend
-- React, Next.js
-- TypeScript / JavaScript
-- HTML, CSS, адаптивная вёрстка
-- Tailwind CSS, CSS Modules
-- Работа с формами, состоянием, API-клиентом
+---
 
-### DevOps / Deploy
-- Linux-серверы, базовая настройка VPS
-- Nginx, Uvicorn/Gunicorn, systemd
-- Docker / docker-compose
-- Настройка домена, HTTPS, переменных окружения
-- Git / GitHub
+## Ключевые достижения
+
+**💰 Production-система лояльности** — [focushouse-loyalt.ru](https://focushouse-loyalt.ru)
+- Оборот через систему: **57+ млн ₽**, 190 активных клиентов
+- Полный цикл: разработка → деплой → поддержка
+- Интеграция с Bitrix24, бонусная система, личный кабинет, админ-панель
+
+**🏆 Альфа Хакатон — финал, Москва**
+- 2-е место на отборочном этапе среди команд со всей России
+- Топ-10 в финале
+- Руководил командой из 4 человек: декомпозиция задач, координация, презентация перед жюри
+- Проект: AI-ассистент для малого бизнеса — мобильное приложение + Telegram-бот + сайт с единым backend и синхронизацией чатов
+
+---
+
+## Опыт работы
+
+**Python Developer (Фриланс)** · 2023 — настоящее время · Удалённо
+
+- Разработал систему лояльности в production с оборотом 57+ млн ₽
+- Интегрировал Bitrix24 CRM в бизнес-процессы клиентов
+- Разрабатывал Telegram-ботов с AI-функциями (OpenAI, OpenRouter)
+- Внедрял интеграции с Яндекс API, платёжными системами
+- Деплоил приложения на Linux VPS (Nginx, Docker, systemd)
+
+---
+
+## Навыки
+
+| Направление | Технологии |
+|---|---|
+| Backend | Python, FastAPI, Django, Flask, REST API, JWT, SQLAlchemy, Alembic |
+| AI / LLM | OpenAI API, OpenRouter, чат-боты, AI-автоматизация бизнес-процессов |
+| Базы данных | PostgreSQL, SQLite, миграции |
+| Frontend | React, Next.js, TypeScript, Tailwind CSS |
+| DevOps | Docker, docker-compose, Linux VPS, Nginx, Uvicorn, HTTPS |
+| Интеграции | Bitrix24, Яндекс API, Telegram Bot API, webhook'и |
+| Инструменты | Git, GitHub, Pytest, Cursor AI, VS Code |
 
 ---
 
 ## Проекты
 
-| Проект | Описание | Стек |
-|---|---|---|
-| [loyalty_system](https://github.com/Sidikov213/loyalty_system) | Backend-сервис системы лояльности с интеграцией Bitrix24, бонусами, админ-панелью и личным кабинетом клиента | FastAPI, PostgreSQL, SQLAlchemy, Alembic, Jinja2 |
-| [Barbershop_hairlab](https://github.com/Sidikov213/Barbershop_hairlab) | Fullstack-система бронирования для барбершопа: клиентский сайт, авторизация, бронирования, админ-панель | Next.js, React, TypeScript, FastAPI, SQLite |
-| [url-shortener-service](https://github.com/Sidikov213/url-shortener-service) | Микросервис сокращения ссылок с REST API, статистикой переходов, миграциями, тестами и Docker | FastAPI, PostgreSQL, SQLAlchemy, Alembic, Pytest, Docker |
-| [Chat_Stats](https://github.com/Sidikov213/Chat_Stats) | Python-скрипт для анализа экспорта чата Telegram/WhatsApp и генерации HTML-отчёта | Python, HTML, CSS |
-| [blog-app](https://github.com/Sidikov213/blog-app) | Приложение блога с backend API, пользователями и frontend-интерфейсом | FastAPI, React, TypeScript, SQLite |
-| [sidikovsd_portfolio](https://github.com/Sidikov213/sidikovsd_portfolio) | Персональный сайт-портфолио | Next.js, React, TypeScript |
+**[loyalty_system](https://github.com/Sidikov213/loyalty_system)**
+Production-система лояльности. Оборот 57+ млн ₽, 190 клиентов. Bitrix24, бонусы, личный кабинет, админ-панель.
+*FastAPI, PostgreSQL, SQLAlchemy, Alembic, Jinja2, Docker*
+
+**[Barbershop_hairlab](https://github.com/Sidikov213/Barbershop_hairlab)**
+Fullstack-система онлайн-бронирования для барбершопа. Авторизация, управление записями, админ-панель. Готова к внедрению.
+*Next.js, React, TypeScript, FastAPI, SQLite*
+
+**[url-shortener-service](https://github.com/Sidikov213/url-shortener-service)**
+Микросервис сокращения ссылок со статистикой, тестами и Docker.
+*FastAPI, PostgreSQL, SQLAlchemy, Pytest, Docker*
 
 ---
 
-## Что я могу делать в команде
+## Образование
 
-- Разрабатывать backend на FastAPI/Django/Flask
-- Делать CRUD, авторизацию, роли, админ-панели и API
-- Подключать PostgreSQL, писать модели и миграции
-- Делать frontend на React/Next.js и связывать его с backend
-- Разворачивать приложение на VPS и настраивать базовый production-запуск
-- Быстро разбираться в чужом коде и дорабатывать существующий проект
-
----
-
-## Сейчас прокачиваю
-
-- Чистую архитектуру backend-приложений
-- Тестирование API
-- PostgreSQL и оптимизацию запросов
-- Docker и production deploy
-- Командную разработку через Pull Request / Code Review
-
----
-
-## Контакты
-
-- Telegram: [@sidikovsd](https://t.me/sidikovsd)
-- Email: [sodirhonsidikov512@gmail.com](mailto:sodirhonsidikov512@gmail.com)
-- Portfolio: [sidikovsd.ru](https://sidikovsd.ru)
-
----
-
-Открыт к предложениям по работе, стажировке и небольшим backend/fullstack-проектам.
+**Красный диплом — Информационные системы и программирование**
+Колледж · 2021–2024
