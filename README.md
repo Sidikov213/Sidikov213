@@ -55,14 +55,22 @@
 </td>
 <td width="50%" valign="top">
 
+### 🎬 [Glint](https://github.com/Sidikov213/glint)
+Редактор записей экрана прямо в браузере: сам приближает камеру туда, где кликаешь и печатаешь, кладёт запись на красивый фон, добавляет кружок веб-камеры и экспортирует MP4/GIF до 4K и в 9:16 для Reels. Ничего не загружается на сервер — всё на WebCodecs.
+<br>`React` `TypeScript` `WebCodecs` `Canvas` `Vite`
+<br>▶️ **[Открыть](https://sidikov213.github.io/glint/)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 📊 [Чатограф](https://github.com/Sidikov213/Chatograf)
 Итоги года вашего чата из Telegram, WhatsApp или Instagram: 12 карточек-сторис, дашборд, 25 наград. Всё считается в браузере, переписка никуда не уходит — проверяется CSP и офлайн-тестом.
 <br>`JavaScript` `Canvas` `esbuild`
 <br>▶️ **[Открыть](https://sidikov213.github.io/Chatograf/)**
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### ♟️ [Chess Coach](https://github.com/Sidikov213/chess_mat)
@@ -70,6 +78,8 @@
 <br>`TypeScript` `Electron` `Stockfish` `Supabase`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### ⏰ [Дорогой сон](https://github.com/Sidikov213/Dorogoy_son)
@@ -78,8 +88,6 @@
 <br>📱 **[Скачать APK](https://github.com/Sidikov213/Dorogoy_son/releases/latest/download/dorogoy-son.apk)**
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 💈 [Hair Lab](https://github.com/Sidikov213/Barbershop_hairlab)
@@ -87,6 +95,8 @@
 <br>`Next.js` `FastAPI` `SQLite` `Docker`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🏔️ [Амиров-Тур](https://github.com/Sidikov213/amirov_tour)
@@ -94,8 +104,6 @@
 <br>`Next.js 16` `React 19` `TypeScript`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🤖 [AI-ассистент для бизнеса](https://github.com/Sidikov213/TG_bot_alfha)
@@ -103,6 +111,8 @@ Telegram-бот бизнес-ассистента с AI для Альфа Хак
 <br>`Python` `aiogram 3` `LLM API` `Docker`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🔗 [URL Shortener](https://github.com/Sidikov213/url-shortener-service)
@@ -110,6 +120,7 @@ Telegram-бот бизнес-ассистента с AI для Альфа Хак
 <br>`FastAPI` `PostgreSQL` `Pytest` `Docker`
 
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
